@@ -1,0 +1,20 @@
+{
+  "id": "/doborka/",
+  "name": "Доборка Бодо Бородо",
+  "short_name": "Бодо Бородо",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#f4f3ef",
+  "description": "Приём листового металла, раскрой и учёт остатков для одного мастера.",
+  "icons": [
+    {
+      "src": "./assets/bodo-borodo-icon-v1.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

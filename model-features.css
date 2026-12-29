@@ -1,0 +1,32 @@
+/* View modes and reusable profiles match the graphite workshop palette. */
+.profile-view-modes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}
+.profile-view-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid #cbd6cc;border-radius:9px;background:#fff;color:#35473b;font:inherit;font-size:14px;font-weight:700;line-height:1.3}
+.profile-view-button:hover{border-color:#b78b50;background:#fbf8f0}
+.profile-view-button.active,.profile-view-button[aria-pressed=true]{border-color:#33403a;background:#34443a;color:#fff;box-shadow:0 2px 6px #20332320}
+.model3d-face{fill:#899a8d;stroke:#53665a;stroke-width:1.1;stroke-linejoin:round}
+.model3d-face-alt{fill:#b0beb0}
+.model3d-edge{fill:none;stroke:#304337;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.model3d-hem{fill:none;stroke:#b77a2c;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.model3d-caption{fill:#52675a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:650}
+.saved-models{margin-top:22px;padding:18px;border:1px solid #d5e0d3;border-radius:12px;background:#f5f8f3;color:#26382d}
+.saved-models h4{margin:0 0 8px;color:#26382d;font-size:16px;line-height:1.35}
+.saved-models-help{margin:0 0 13px;color:#526b58;font-size:13px;line-height:1.55}
+.saved-models-row{display:flex;align-items:stretch;gap:8px}
+.saved-models-row input[type=text]{min-width:0;flex:1;min-height:48px;padding:10px 12px;border:1px solid #cdd9ce;border-radius:9px;background:white;color:#24362a;font:inherit;font-size:16px}
+.saved-models-row button,.saved-models-tools button,.saved-models-import{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 14px;border:1px solid #b89a6b;border-radius:9px;background:#fff8eb;color:#4f402a;font:inherit;font-size:13px;font-weight:700;line-height:1.35;cursor:pointer}
+.saved-models-row button{background:#34443a;color:#fff;border-color:#34443a}
+.saved-models-row button:hover,.saved-models-tools button:hover,.saved-models-import:hover{filter:brightness(.96)}
+.saved-models-status{margin:10px 0 0;min-height:0;color:#526d58;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.saved-models-status:empty{display:none}
+.saved-models-list{display:grid;gap:8px;margin:12px 0}
+.saved-models-empty{margin:0;color:#64796a;font-size:13px}
+.saved-models-item{display:flex;align-items:stretch;gap:8px;min-width:0}
+.saved-models-load{flex:1;min-width:0;min-height:46px;padding:9px 12px;text-align:left;overflow-wrap:anywhere;border:1px solid #d7e2d5;border-radius:8px;background:#fff;color:#2c4030;font:inherit;font-size:14px;font-weight:650;line-height:1.4}
+.saved-models-remove{flex:0 0 46px;min-height:46px;border:1px solid #e6d3c8;border-radius:8px;background:#fff8f4;color:#98563d;font-size:22px}
+.saved-models-tools{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;border-top:1px solid #dfe8de;padding-top:13px}
+.saved-models-import{position:relative;overflow:hidden}
+.saved-models-import input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.profile-view-button:focus-visible,.saved-models button:focus-visible,.saved-models input:focus-visible,.saved-models-import:focus-within{outline:3px solid #b77c28;outline-offset:3px}
+@media(max-width:600px){.saved-models{padding:14px}.saved-models-row{flex-direction:column}.saved-models-row button,.saved-models-row input[type=text]{width:100%;min-height:50px}.saved-models-tools{display:grid;grid-template-columns:1fr 1fr}.saved-models-tools button,.saved-models-import{min-width:0;min-height:50px;padding:10px 8px;text-align:center}.profile-view-button{flex:1}}
+@media(max-width:350px){.saved-models-tools{grid-template-columns:1fr}}
+@media print{.profile-view-modes,.saved-models{display:none!important}}
